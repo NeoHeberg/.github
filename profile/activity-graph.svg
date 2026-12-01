@@ -12,36 +12,36 @@
 <line x1="80" y1="290.0" x2="1160" y2="290.0" class="axe-line" stroke-dasharray="3,3"/>
 <text x="70" y="294.0" text-anchor="end">0</text>
 <line x1="80" y1="240.0" x2="1160" y2="240.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="244.0" text-anchor="end">140</text>
+<text x="70" y="244.0" text-anchor="end">170</text>
 <line x1="80" y1="190.0" x2="1160" y2="190.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="194.0" text-anchor="end">280</text>
+<text x="70" y="194.0" text-anchor="end">340</text>
 <line x1="80" y1="140.0" x2="1160" y2="140.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="144.0" text-anchor="end">420</text>
+<text x="70" y="144.0" text-anchor="end">510</text>
 <line x1="80" y1="90.0" x2="1160" y2="90.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="94.0" text-anchor="end">560</text>
+<text x="70" y="94.0" text-anchor="end">680</text>
 <line x1="80" y1="40.0" x2="1160" y2="40.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="44.0" text-anchor="end">700</text>
-<rect x="80.0" y="284.64285714285717" width="86.0" height="5.357142857142857" class="bar-green"/>
+<text x="70" y="44.0" text-anchor="end">850</text>
+<rect x="80.0" y="285.5882352941176" width="86.0" height="4.411764705882353" class="bar-green"/>
 <text x="123.0" y="310" text-anchor="middle">Jan</text>
-<rect x="170.0" y="260.0" width="86.0" height="30.0" class="bar-green"/>
+<rect x="170.0" y="265.29411764705884" width="86.0" height="24.705882352941174" class="bar-green"/>
 <text x="213.0" y="310" text-anchor="middle">Fév</text>
-<rect x="260.0" y="247.85714285714286" width="86.0" height="42.14285714285714" class="bar-green"/>
+<rect x="260.0" y="255.29411764705884" width="86.0" height="34.705882352941174" class="bar-green"/>
 <text x="303.0" y="310" text-anchor="middle">Mar</text>
-<rect x="350.0" y="253.21428571428572" width="86.0" height="36.785714285714285" class="bar-green"/>
+<rect x="350.0" y="259.70588235294116" width="86.0" height="30.294117647058822" class="bar-green"/>
 <text x="393.0" y="310" text-anchor="middle">Avr</text>
-<rect x="440.0" y="218.21428571428572" width="86.0" height="71.78571428571429" class="bar-green"/>
+<rect x="440.0" y="230.88235294117646" width="86.0" height="59.11764705882353" class="bar-green"/>
 <text x="483.0" y="310" text-anchor="middle">Mai</text>
-<rect x="530.0" y="196.78571428571428" width="86.0" height="93.21428571428571" class="bar-green"/>
+<rect x="530.0" y="213.23529411764707" width="86.0" height="76.76470588235294" class="bar-green"/>
 <text x="573.0" y="310" text-anchor="middle">Juin</text>
-<rect x="620.0" y="235.0" width="86.0" height="55.0" class="bar-green"/>
+<rect x="620.0" y="244.70588235294116" width="86.0" height="45.294117647058826" class="bar-green"/>
 <text x="663.0" y="310" text-anchor="middle">Juil</text>
-<rect x="710.0" y="179.64285714285714" width="86.0" height="110.35714285714286" class="bar-green"/>
+<rect x="710.0" y="199.11764705882354" width="86.0" height="90.88235294117646" class="bar-green"/>
 <text x="753.0" y="310" text-anchor="middle">Aoû</text>
-<rect x="800.0" y="82.85714285714283" width="86.0" height="207.14285714285717" class="bar-green"/>
+<rect x="800.0" y="119.41176470588235" width="86.0" height="170.58823529411765" class="bar-green"/>
 <text x="843.0" y="310" text-anchor="middle">Sep</text>
-<rect x="890.0" y="68.21428571428572" width="86.0" height="221.78571428571428" class="bar-green"/>
+<rect x="890.0" y="107.35294117647058" width="86.0" height="182.64705882352942" class="bar-green"/>
 <text x="933.0" y="310" text-anchor="middle">Oct</text>
-<rect x="980.0" y="44.28571428571428" width="86.0" height="245.71428571428572" class="bar-green"/>
+<rect x="980.0" y="45.29411764705881" width="86.0" height="244.7058823529412" class="bar-green"/>
 <text x="1023.0" y="310" text-anchor="middle">Nov</text>
 <rect x="1070.0" y="290.0" width="86.0" height="0.0" class="bar-empty"/>
 <text x="1113.0" y="310" text-anchor="middle">Déc</text>
