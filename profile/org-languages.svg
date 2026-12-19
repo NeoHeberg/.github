@@ -16,9 +16,9 @@
 <text x="330" y="133" class="lang">HTML</text>
 <rect x="20" y="150" width="47.82386754931488" height="16" rx="4" fill="#2b7489"/>
 <text x="330" y="163" class="lang">JavaScript</text>
-<rect x="20" y="180" width="25.839812449746447" height="16" rx="4" fill="#3572a5"/>
+<rect x="20" y="180" width="25.84990308621595" height="16" rx="4" fill="#3572a5"/>
 <text x="330" y="193" class="lang">Go</text>
-<rect x="20" y="210" width="19.552505042873797" height="16" rx="4" fill="#89e051"/>
+<rect x="20" y="210" width="19.572099650901787" height="16" rx="4" fill="#89e051"/>
 <text x="330" y="223" class="lang">Shell</text>
 <rect x="20" y="240" width="10.012883813295849" height="16" rx="4" fill="#dea584"/>
 <text x="330" y="253" class="lang">Dart</text>
