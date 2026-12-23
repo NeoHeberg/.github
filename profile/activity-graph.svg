@@ -12,38 +12,38 @@
 <line x1="80" y1="290.0" x2="1160" y2="290.0" class="axe-line" stroke-dasharray="3,3"/>
 <text x="70" y="294.0" text-anchor="end">0</text>
 <line x1="80" y1="240.0" x2="1160" y2="240.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="244.0" text-anchor="end">275</text>
+<text x="70" y="244.0" text-anchor="end">300</text>
 <line x1="80" y1="190.0" x2="1160" y2="190.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="194.0" text-anchor="end">550</text>
+<text x="70" y="194.0" text-anchor="end">600</text>
 <line x1="80" y1="140.0" x2="1160" y2="140.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="144.0" text-anchor="end">825</text>
+<text x="70" y="144.0" text-anchor="end">900</text>
 <line x1="80" y1="90.0" x2="1160" y2="90.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="94.0" text-anchor="end">1100</text>
+<text x="70" y="94.0" text-anchor="end">1200</text>
 <line x1="80" y1="40.0" x2="1160" y2="40.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="44.0" text-anchor="end">1375</text>
-<rect x="80.0" y="286.1818181818182" width="86.0" height="3.8181818181818183" class="bar-green"/>
+<text x="70" y="44.0" text-anchor="end">1500</text>
+<rect x="80.0" y="286.5" width="86.0" height="3.5" class="bar-green"/>
 <text x="123.0" y="310" text-anchor="middle">Jan</text>
-<rect x="170.0" y="272.1818181818182" width="86.0" height="17.81818181818182" class="bar-green"/>
+<rect x="170.0" y="273.6666666666667" width="86.0" height="16.333333333333332" class="bar-green"/>
 <text x="213.0" y="310" text-anchor="middle">Fév</text>
-<rect x="260.0" y="264.90909090909093" width="86.0" height="25.09090909090909" class="bar-green"/>
+<rect x="260.0" y="267.0" width="86.0" height="23.0" class="bar-green"/>
 <text x="303.0" y="310" text-anchor="middle">Mar</text>
-<rect x="350.0" y="271.09090909090907" width="86.0" height="18.90909090909091" class="bar-green"/>
+<rect x="350.0" y="272.6666666666667" width="86.0" height="17.333333333333332" class="bar-green"/>
 <text x="393.0" y="310" text-anchor="middle">Avr</text>
-<rect x="440.0" y="253.45454545454544" width="86.0" height="36.54545454545455" class="bar-green"/>
+<rect x="440.0" y="256.5" width="86.0" height="33.5" class="bar-green"/>
 <text x="483.0" y="310" text-anchor="middle">Mai</text>
-<rect x="530.0" y="242.0" width="86.0" height="48.0" class="bar-green"/>
+<rect x="530.0" y="246.0" width="86.0" height="44.0" class="bar-green"/>
 <text x="573.0" y="310" text-anchor="middle">Juin</text>
-<rect x="620.0" y="262.0" width="86.0" height="28.0" class="bar-green"/>
+<rect x="620.0" y="264.3333333333333" width="86.0" height="25.666666666666668" class="bar-green"/>
 <text x="663.0" y="310" text-anchor="middle">Juil</text>
-<rect x="710.0" y="233.8181818181818" width="86.0" height="56.18181818181818" class="bar-green"/>
+<rect x="710.0" y="238.5" width="86.0" height="51.5" class="bar-green"/>
 <text x="753.0" y="310" text-anchor="middle">Aoû</text>
-<rect x="800.0" y="184.54545454545456" width="86.0" height="105.45454545454545" class="bar-green"/>
+<rect x="800.0" y="193.33333333333331" width="86.0" height="96.66666666666667" class="bar-green"/>
 <text x="843.0" y="310" text-anchor="middle">Sep</text>
-<rect x="890.0" y="177.0909090909091" width="86.0" height="112.9090909090909" class="bar-green"/>
+<rect x="890.0" y="186.5" width="86.0" height="103.5" class="bar-green"/>
 <text x="933.0" y="310" text-anchor="middle">Oct</text>
-<rect x="980.0" y="129.0909090909091" width="86.0" height="160.9090909090909" class="bar-green"/>
+<rect x="980.0" y="142.5" width="86.0" height="147.5" class="bar-green"/>
 <text x="1023.0" y="310" text-anchor="middle">Nov</text>
-<rect x="1070.0" y="40.363636363636374" width="86.0" height="249.63636363636363" class="bar-green"/>
+<rect x="1070.0" y="40.166666666666686" width="86.0" height="249.83333333333331" class="bar-green"/>
 <text x="1113.0" y="310" text-anchor="middle">Déc</text>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">Activité de NeoHeberg en 2026</text>
