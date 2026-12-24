@@ -10,18 +10,18 @@
 <text x="20" y="30" class="title">Langages les plus utilisés</text>
 <rect x="20" y="60" width="300.0" height="16" rx="4" fill="#f1e05a"/>
 <text x="330" y="73" class="lang">PHP</text>
-<rect x="20" y="90" width="137.0950713197898" height="16" rx="4" fill="#e34c26"/>
+<rect x="20" y="90" width="134.26670334734214" height="16" rx="4" fill="#e34c26"/>
 <text x="330" y="103" class="lang">TypeScript</text>
-<rect x="20" y="120" width="43.151264463899366" height="16" rx="4" fill="#563d7c"/>
+<rect x="20" y="120" width="42.261023456652495" height="16" rx="4" fill="#563d7c"/>
 <text x="330" y="133" class="lang">HTML</text>
-<rect x="20" y="150" width="41.93660013911196" height="16" rx="4" fill="#2b7489"/>
+<rect x="20" y="150" width="41.275547253017635" height="16" rx="4" fill="#2b7489"/>
 <text x="330" y="163" class="lang">JavaScript</text>
-<rect x="20" y="180" width="32.2434066314208" height="16" rx="4" fill="#3572a5"/>
+<rect x="20" y="180" width="31.57820242122573" height="16" rx="4" fill="#3572a5"/>
 <text x="330" y="193" class="lang">Go</text>
-<rect x="20" y="210" width="19.44330732268137" height="16" rx="4" fill="#89e051"/>
+<rect x="20" y="210" width="19.080206594814406" height="16" rx="4" fill="#89e051"/>
 <text x="330" y="223" class="lang">Shell</text>
-<rect x="20" y="240" width="8.746867774456414" height="16" rx="4" fill="#dea584"/>
+<rect x="20" y="240" width="8.566413725785331" height="16" rx="4" fill="#dea584"/>
 <text x="330" y="253" class="lang">Dart</text>
-<rect x="20" y="270" width="6.17387172260518" height="16" rx="4" fill="#ffac45"/>
+<rect x="20" y="270" width="6.046500396429022" height="16" rx="4" fill="#ffac45"/>
 <text x="330" y="283" class="lang">Blade</text>
 </svg>
