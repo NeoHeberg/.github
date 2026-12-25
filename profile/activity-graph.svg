@@ -12,38 +12,38 @@
 <line x1="80" y1="290.0" x2="1160" y2="290.0" class="axe-line" stroke-dasharray="3,3"/>
 <text x="70" y="294.0" text-anchor="end">0</text>
 <line x1="80" y1="240.0" x2="1160" y2="240.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="244.0" text-anchor="end">320</text>
+<text x="70" y="244.0" text-anchor="end">325</text>
 <line x1="80" y1="190.0" x2="1160" y2="190.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="194.0" text-anchor="end">640</text>
+<text x="70" y="194.0" text-anchor="end">650</text>
 <line x1="80" y1="140.0" x2="1160" y2="140.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="144.0" text-anchor="end">960</text>
+<text x="70" y="144.0" text-anchor="end">975</text>
 <line x1="80" y1="90.0" x2="1160" y2="90.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="94.0" text-anchor="end">1280</text>
+<text x="70" y="94.0" text-anchor="end">1300</text>
 <line x1="80" y1="40.0" x2="1160" y2="40.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="44.0" text-anchor="end">1600</text>
-<rect x="80.0" y="286.71875" width="86.0" height="3.28125" class="bar-green"/>
+<text x="70" y="44.0" text-anchor="end">1625</text>
+<rect x="80.0" y="286.7692307692308" width="86.0" height="3.230769230769231" class="bar-green"/>
 <text x="123.0" y="310" text-anchor="middle">Jan</text>
-<rect x="170.0" y="274.6875" width="86.0" height="15.3125" class="bar-green"/>
+<rect x="170.0" y="274.9230769230769" width="86.0" height="15.076923076923077" class="bar-green"/>
 <text x="213.0" y="310" text-anchor="middle">Fév</text>
-<rect x="260.0" y="268.4375" width="86.0" height="21.5625" class="bar-green"/>
+<rect x="260.0" y="268.7692307692308" width="86.0" height="21.23076923076923" class="bar-green"/>
 <text x="303.0" y="310" text-anchor="middle">Mar</text>
-<rect x="350.0" y="273.75" width="86.0" height="16.25" class="bar-green"/>
+<rect x="350.0" y="274.0" width="86.0" height="16.0" class="bar-green"/>
 <text x="393.0" y="310" text-anchor="middle">Avr</text>
-<rect x="440.0" y="258.59375" width="86.0" height="31.406249999999996" class="bar-green"/>
+<rect x="440.0" y="259.0769230769231" width="86.0" height="30.923076923076923" class="bar-green"/>
 <text x="483.0" y="310" text-anchor="middle">Mai</text>
-<rect x="530.0" y="248.75" width="86.0" height="41.25" class="bar-green"/>
+<rect x="530.0" y="249.3846153846154" width="86.0" height="40.61538461538461" class="bar-green"/>
 <text x="573.0" y="310" text-anchor="middle">Juin</text>
-<rect x="620.0" y="265.9375" width="86.0" height="24.0625" class="bar-green"/>
+<rect x="620.0" y="266.3076923076923" width="86.0" height="23.692307692307693" class="bar-green"/>
 <text x="663.0" y="310" text-anchor="middle">Juil</text>
-<rect x="710.0" y="241.71875" width="86.0" height="48.28125" class="bar-green"/>
+<rect x="710.0" y="242.46153846153845" width="86.0" height="47.53846153846153" class="bar-green"/>
 <text x="753.0" y="310" text-anchor="middle">Aoû</text>
-<rect x="800.0" y="199.375" width="86.0" height="90.625" class="bar-green"/>
+<rect x="800.0" y="200.76923076923077" width="86.0" height="89.23076923076923" class="bar-green"/>
 <text x="843.0" y="310" text-anchor="middle">Sep</text>
-<rect x="890.0" y="192.96875" width="86.0" height="97.03125" class="bar-green"/>
+<rect x="890.0" y="194.46153846153845" width="86.0" height="95.53846153846155" class="bar-green"/>
 <text x="933.0" y="310" text-anchor="middle">Oct</text>
-<rect x="980.0" y="151.71875" width="86.0" height="138.28125" class="bar-green"/>
+<rect x="980.0" y="153.84615384615384" width="86.0" height="136.15384615384616" class="bar-green"/>
 <text x="1023.0" y="310" text-anchor="middle">Nov</text>
-<rect x="1070.0" y="40.0" width="86.0" height="250.0" class="bar-green"/>
+<rect x="1070.0" y="40.923076923076906" width="86.0" height="249.0769230769231" class="bar-green"/>
 <text x="1113.0" y="310" text-anchor="middle">Déc</text>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">Activité de NeoHeberg en 2026</text>
