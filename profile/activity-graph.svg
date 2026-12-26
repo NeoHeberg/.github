@@ -43,7 +43,7 @@
 <text x="933.0" y="310" text-anchor="middle">Oct</text>
 <rect x="980.0" y="153.84615384615384" width="86.0" height="136.15384615384616" class="bar-green"/>
 <text x="1023.0" y="310" text-anchor="middle">Nov</text>
-<rect x="1070.0" y="40.923076923076906" width="86.0" height="249.0769230769231" class="bar-green"/>
+<rect x="1070.0" y="40.769230769230774" width="86.0" height="249.23076923076923" class="bar-green"/>
 <text x="1113.0" y="310" text-anchor="middle">Déc</text>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">Activité de NeoHeberg en 2026</text>
