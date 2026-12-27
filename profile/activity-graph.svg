@@ -12,38 +12,38 @@
 <line x1="80" y1="290.0" x2="1160" y2="290.0" class="axe-line" stroke-dasharray="3,3"/>
 <text x="70" y="294.0" text-anchor="end">0</text>
 <line x1="80" y1="240.0" x2="1160" y2="240.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="244.0" text-anchor="end">350</text>
+<text x="70" y="244.0" text-anchor="end">355</text>
 <line x1="80" y1="190.0" x2="1160" y2="190.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="194.0" text-anchor="end">700</text>
+<text x="70" y="194.0" text-anchor="end">710</text>
 <line x1="80" y1="140.0" x2="1160" y2="140.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="144.0" text-anchor="end">1050</text>
+<text x="70" y="144.0" text-anchor="end">1065</text>
 <line x1="80" y1="90.0" x2="1160" y2="90.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="94.0" text-anchor="end">1400</text>
+<text x="70" y="94.0" text-anchor="end">1420</text>
 <line x1="80" y1="40.0" x2="1160" y2="40.0" class="axe-line" stroke-dasharray="3,3"/>
-<text x="70" y="44.0" text-anchor="end">1750</text>
-<rect x="80.0" y="287.0" width="86.0" height="3.0" class="bar-green"/>
+<text x="70" y="44.0" text-anchor="end">1775</text>
+<rect x="80.0" y="287.0422535211268" width="86.0" height="2.9577464788732395" class="bar-green"/>
 <text x="123.0" y="310" text-anchor="middle">Jan</text>
-<rect x="170.0" y="276.0" width="86.0" height="14.0" class="bar-green"/>
+<rect x="170.0" y="276.19718309859155" width="86.0" height="13.80281690140845" class="bar-green"/>
 <text x="213.0" y="310" text-anchor="middle">Fév</text>
-<rect x="260.0" y="270.2857142857143" width="86.0" height="19.714285714285715" class="bar-green"/>
+<rect x="260.0" y="270.5633802816901" width="86.0" height="19.43661971830986" class="bar-green"/>
 <text x="303.0" y="310" text-anchor="middle">Mar</text>
-<rect x="350.0" y="275.14285714285717" width="86.0" height="14.857142857142858" class="bar-green"/>
+<rect x="350.0" y="275.3521126760563" width="86.0" height="14.647887323943662" class="bar-green"/>
 <text x="393.0" y="310" text-anchor="middle">Avr</text>
-<rect x="440.0" y="261.2857142857143" width="86.0" height="28.71428571428571" class="bar-green"/>
+<rect x="440.0" y="261.6901408450704" width="86.0" height="28.309859154929576" class="bar-green"/>
 <text x="483.0" y="310" text-anchor="middle">Mai</text>
-<rect x="530.0" y="252.28571428571428" width="86.0" height="37.714285714285715" class="bar-green"/>
+<rect x="530.0" y="252.8169014084507" width="86.0" height="37.183098591549296" class="bar-green"/>
 <text x="573.0" y="310" text-anchor="middle">Juin</text>
-<rect x="620.0" y="268.0" width="86.0" height="22.0" class="bar-green"/>
+<rect x="620.0" y="268.3098591549296" width="86.0" height="21.690140845070424" class="bar-green"/>
 <text x="663.0" y="310" text-anchor="middle">Juil</text>
-<rect x="710.0" y="245.85714285714286" width="86.0" height="44.142857142857146" class="bar-green"/>
+<rect x="710.0" y="246.4788732394366" width="86.0" height="43.521126760563384" class="bar-green"/>
 <text x="753.0" y="310" text-anchor="middle">Aoû</text>
-<rect x="800.0" y="207.14285714285717" width="86.0" height="82.85714285714285" class="bar-green"/>
+<rect x="800.0" y="208.30985915492957" width="86.0" height="81.69014084507043" class="bar-green"/>
 <text x="843.0" y="310" text-anchor="middle">Sep</text>
-<rect x="890.0" y="201.28571428571428" width="86.0" height="88.71428571428572" class="bar-green"/>
+<rect x="890.0" y="202.53521126760563" width="86.0" height="87.46478873239437" class="bar-green"/>
 <text x="933.0" y="310" text-anchor="middle">Oct</text>
-<rect x="980.0" y="163.57142857142858" width="86.0" height="126.42857142857142" class="bar-green"/>
+<rect x="980.0" y="165.35211267605632" width="86.0" height="124.64788732394366" class="bar-green"/>
 <text x="1023.0" y="310" text-anchor="middle">Nov</text>
-<rect x="1070.0" y="42.14285714285714" width="86.0" height="247.85714285714286" class="bar-green"/>
+<rect x="1070.0" y="41.549295774647874" width="86.0" height="248.45070422535213" class="bar-green"/>
 <text x="1113.0" y="310" text-anchor="middle">Déc</text>
 <line x1="80" y1="290" x2="1160" y2="290" class="axe-line"/>
 <text x="600.0" y="28" text-anchor="middle" class="title">Activité de NeoHeberg en 2026</text>
